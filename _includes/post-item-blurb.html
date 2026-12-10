@@ -34,7 +34,8 @@
         {%- if modified -%} - <time datetime="{{modified_datetime}}">{{modified}}</time>{%- endif -%}
     </div>
     <div class="article-tags">
-    {% for tag in post.tags %}
+    {% assign my_post_tags = post.tags | where_exp: "tag", "tag != 'lesswrong'" %}
+    {% for tag in my_post_tags %}
         <a href="{{ site.baseurl }}/#{{tag | downcase}}">{{tag}}</a>
         <br>
     {% endfor %}

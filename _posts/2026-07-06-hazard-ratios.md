@@ -2,7 +2,7 @@
 layout: post
 title: "Life with hazard ratios"
 image: /img/hazard-ratios/shooting-the-rapids.jpg
-tags: [science, health, math]
+tags: [science, health, math, lesswrong]
 description: "How to discount your expectations"
 excerpt: ""
 permalink: /hazard-ratios/

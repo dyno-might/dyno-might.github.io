@@ -72,7 +72,8 @@ layout: default
           {% assign all_tags_raw = all_tags_raw | append: current_post_tags_joined | append: " " %}
         {% endif %}
       {% endfor %}
-      {% assign unique_sorted_tags = all_tags_raw | split: " " | compact | uniq | sort %}
+      {% assign visible_tags = all_tags_raw | where_exp: "tag", "tag != 'lesswrong'" %}
+      {% assign unique_sorted_tags = visible_tags | split: " " | compact | uniq | sort %}
       {% for tag in unique_sorted_tags %}
           <a href="/#{{ tag | slugify }}" style="display:inline; padding-left:1ch; padding-right:1ch;">{{tag}}</a>
       {% endfor %}
@@ -204,7 +205,8 @@ document.addEventListener('DOMContentLoaded', function() {
       <time title='Published: {{ page.date | date: "%b %d %Y" }}'>{{ page.date | date: "%b %Y" }}</time>
     {% endif %}
     ·
-    {% for tag in page.tags %}
+    {% assign visible_tags = page.tags | where_exp: "tag", "tag != 'lesswrong'" %}
+    {% for tag in visible_tags %}
         <a href="/#{{tag | downcase}}">#{{tag}}</a> 
     {% endfor %}
 

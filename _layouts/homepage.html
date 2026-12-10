@@ -9,7 +9,8 @@ layout: default
 {% assign all_tags_raw = "" %}
 {% for post in site.posts %}
   {% if post.tags %}
-    {% assign current_post_tags_joined = post.tags | join: " " %}
+    {% assign my_post_tags = post.tags | where_exp: "tag", "tag != 'lesswrong'" %}
+    {% assign current_post_tags_joined = my_post_tags | join: " " %}
     {% assign all_tags_raw = all_tags_raw | append: current_post_tags_joined | append: " " %}
   {% endif %}
 {% endfor %}
