@@ -8,8 +8,8 @@ permalink: /feed-readers/
 # seo:
 #   date_modified: 2026-07-04
 #   last_modified_at: 2026-07-04
-#comment:
-# lemmy: "https://lemmy.world/post/54197370"
+comment:
+  lemmy: "https://lemmy.world/post/55660180"
 # substack: "https://dynomight.substack.com/p/feed-readers"
 #head: ""
 
