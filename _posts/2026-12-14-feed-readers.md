@@ -10,7 +10,7 @@ permalink: /feed-readers/
 #   last_modified_at: 2026-07-04
 comment:
   lemmy: "https://lemmy.world/post/55660180"
-# substack: "https://dynomight.substack.com/p/feed-readers"
+  substack: "https://dynomight.substack.com/p/feed-readers"
 #head: ""
 
 ---
