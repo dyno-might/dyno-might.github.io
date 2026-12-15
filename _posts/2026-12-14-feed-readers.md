@@ -2,7 +2,7 @@
 layout: post
 title: "Feed readers have colossal screaming design issues"
 image: /img/feed-readers/morgen-på-promenade.jpg
-tags: [computer, writing]
+tags: [computer, writing, lesswrong]
 description: "for example being bad"
 permalink: /feed-readers/
 # seo:
