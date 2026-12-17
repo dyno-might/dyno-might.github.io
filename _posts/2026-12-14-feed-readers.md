@@ -5,12 +5,13 @@ image: /img/feed-readers/morgen-på-promenade.jpg
 tags: [computer, writing, lesswrong]
 description: "for example being bad"
 permalink: /feed-readers/
-# seo:
-#   date_modified: 2026-07-04
-#   last_modified_at: 2026-07-04
+seo:
+  date_modified: 2026-12-17
+  last_modified_at: 2026-12-17
 comment:
   lemmy: "https://lemmy.world/post/55660180"
   substack: "https://dynomight.substack.com/p/feed-readers"
+  lobsters: "https://lobste.rs/s/0tev1o/feed_readers_have_design_issues"
 #head: ""
 
 ---
@@ -214,7 +215,7 @@ So, if the top-level interface just shows blog titles, then you need to decide w
 
 Well, you start by reminding yourself that people want to (a) see stuff they like, and (b) not have any magic algorithm moving around or hiding things, and (c) spend zero effort creating filters or rules. Since that's impossible, something has to give. But what?
 
-Well, you can ask the user to create rules. But if so, it must be *really* easy. I doubt that more than 10% of users will spend more than a few seconds on this, and only that if it's ridiculously easy and obvious and delightful. Instead of thinking about *the easiest way to manage a powerful set of rules*, I suggest thinking about *what rules are possible given the ultra-severe constraints that human nature places on simplicity / easiness / obviousness / delight?*
+Well, you can ask the user to create rules. But if so, it must be *really* easy. I doubt that more than 10% of users will spend more than a few seconds on this, and only that if it's ridiculously easy and obvious and delightful. Instead of thinking about the easiest way to manage a powerful set of rules, I suggest thinking about what rules are possible given the ultra-severe constraints that human nature places on simplicity / easiness / obviousness / delight.
 
 And yet, those simple rules must be sufficient to spark joy when they look at the list of post titles. A few boring titles are fine, but users need to see *mostly* good stuff despite expending almost zero effort. That's just how it is.
 
@@ -251,7 +252,7 @@ But say you don't want users to have to create rules, but you also don't want to
 
 ## But seriously, don't people hate creating rules?
 
-OK, yes! Maybe rules as discussed in the previous section should be part of the solution at all. But if you want fine-grained post-level curation and you don't want rules, that leaves you with algorithmic ranking.
+OK, yes! Maybe rules as discussed in the previous section shouldn't be part of the solution at all. But if you want fine-grained post-level curation and you don't want rules, that leaves you with algorithmic ranking.
 
 I see three major concerns about algorithms: They could be inaccurate, they could be evil, or they could require the user to spend too much time rating stuff. For feed readers, I conjecture that none of these are huge problems.
 
@@ -259,13 +260,13 @@ To start, why do people think algorithms are inaccurate or evil? Well, if you go
 
 That is to say, if you had users rate individual blog posts, I expect that algorithms would be *very* good at predicting what ratings they'd give to future posts. I think people underrate this, simply because we don't interact with many algorithms that work that way.
 
-And the algorithm doesn't even need to be clever. It's not trying to choose the best movies from the last 100 years. It just needs to take a small set of recent posts and conservatively filter out the ones the user won't read. Often that will be very simple things like, *Don't show Open Threads from Alice* or *Don't show posts with more than 3000 words from Dynomight*. Think of something similar to a spam filter, except solving a vastly easier problem.
+And the algorithm doesn't even need to be clever. It's not trying to choose the best movies from the last 100 years. It just needs to take a small set of recent posts and conservatively filter out the ones the user won't read. Often that will be very simple things like, *Don't show Open Threads from Alice* or *Don't show posts with more than 3000 words from Dynomight*. Think of something similar to an email spam filter, except solving a vastly easier problem.
 
 ![](/img/feed-readers/Garden With Red House.jpg)
 
 Still, isn't it a bad experience to ask users to rate posts? Maybe. It's a compromise. But because the problem is so easy, I think the algorithm could do very damned well with very few ratings. In steady-state, the user shouldn't need to do more than correct the occasional mistake. Nobody looks forward to marking emails as spam, but it's not a huge burden.
 
-But maybe people don't want that. Or maybe there's too much distance between explicit ratings and behavior. If you use explicit ratings only, maybe users will give high ratings only to blog posts about Danish poetry, then they'll look at their feed full of Danish poetry, yawn, and go back to social media, where they can get political rage and thirst traps.
+But maybe people don't want that. Or maybe there's too much distance between explicit ratings and behavior—if you use explicit ratings only, users will give high ratings only to blog posts about Danish poetry, then they'll look at their feed full of Danish poetry, yawn, and go back to social media, where they can get political rage and thirst traps.
 
 Fine. Just use implicit signals like reading behavior. The amount of evil this can produce is quite small, because no matter how much you pander to the user's grubby implicit preferences, you're still working inside a set of user-chosen subscriptions. That still leaves you very, *very* far from social-media style engagement-maxxing. 
 
@@ -277,7 +278,7 @@ Actually, it's not the small things. It's the big things. But there are also a h
 
 1. Search should work. If I search for "dyn", it should ~immediately show me ~all the blogs that start with "dyn", sorted in some sensible way. I shouldn't need to know what a URL is. It just needs to work.
 
-2. If I start reading a post and then go back to it later, it should remember where I stopped. That's what happens if you stop watching a movie or listening to a podcast. Yet almost no feed readers do it, leading to sub-socially-optimal production of 5871-word long manifestos about feed readers.
+2. If I start reading a post and then go back to it later, it should remember where I stopped. That's what happens if you stop watching a movie or listening to a podcast. Yet almost no feed readers do it. This leads to sub-socially-optimal production of 5871-word-long manifestos about feed readers.
 
 3. Footnotes should work. We need more footnotes! If you click/hover on a footnote, it should do some sort of nice popover/sidenote thing *in the reader*. Currently, some readers do an inferior thing where they jump to the bottom and back, but they only do it if the blog uses the right technical incantations[^4], so users have no way of knowing if clicking a footnote will do that, or open a web browser, or do nothing. It needs to always work.
 
@@ -285,7 +286,7 @@ Actually, it's not the small things. It's the big things. But there are also a h
 
 5. I want to go fast. At least, if the interface requires you to interact to see new posts from different blogs, that interaction needs to be *really* fast, because you need to do that many times just to get a sense of what's new.
 
-6. Tables should work. Even if the table is huge, it should work. (This is harder than it might seem.) And equations, blockquotes, lists, blockquotes inside of lists, expandy boxes, and multiple image formats: They all need to works.
+6. Tables should work. Even if the table is huge, it should work. (This is harder than it might seem.) And equations, blockquotes, lists, blockquotes inside of lists, expandy boxes, and multiple image formats: They all need to work.
 
 Since I'm being so demanding, let me also suggest something that *doesn't* need to work at first, namely multi-device sync. This is definitely a nice feature, but it's technically difficult, because it means you can't just build a self-contained "app". Instead you have to have to have some way of saving and restoring state, and then build some kind of internet service thing that can resolve conflicts between different devices. This calcifies design choices when you need to stay flexible. Once you get over the idea of unread counts, it's not worth it. Worry about it later.
 
