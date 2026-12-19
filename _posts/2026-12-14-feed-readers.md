@@ -6,8 +6,8 @@ tags: [computer, writing, lesswrong]
 description: "for example being bad"
 permalink: /feed-readers/
 seo:
-  date_modified: 2026-12-17
-  last_modified_at: 2026-12-17
+  date_modified: 2026-12-19
+  last_modified_at: 2026-12-19
 comment:
   lemmy: "https://lemmy.world/post/55660180"
   substack: "https://dynomight.substack.com/p/feed-readers"
@@ -199,7 +199,7 @@ Problem (a) is solved by deleting unread counts and replacing them with somethin
 
 Is this perfect? Definitely not. (You can't see post titles without interacting!) But it's one way to trade the tradeoffs, and one that behaves sanely for people who make zero curation effort.
 
-A second option for the top-level interface is some kind of list of posts. This has the advantage of directly showing new stuff. But I still think it's a total disaster by default, hence the 2nd law. But it's useful in some cases. Obviously, it works for the ultra-hard feed reader completionists who use it now, small in number but dear to our hearts. It might also work if combined with some opinionated rules or filters. And it could work as a secondary *Chef's Choice* view that doesn't try to be comprehensive, but just shows a few things the algorithm thinks the user shouldn't miss.
+A second option for the top-level interface is some kind of list of posts. This has the advantage of directly showing new stuff. But I still think it's a total disaster by default, hence the 2nd law. Still, it's useful in some cases. Most obviously, it works for the ultra-hard feed reader completionists who use it now, small in number but dear to our hearts. It might also work if combined with some opinionated rules or filters. And it could work as a secondary *Chef's Choice* view that doesn't try to be comprehensive, but just shows a few things the algorithm thinks the user shouldn't miss.
 
 Personally, I'm fond of a third option, which is a sort of hybrid:
 
@@ -213,13 +213,11 @@ I've been using a version of this for a few months and I like it. But I found th
 
 So, if the top-level interface just shows blog titles, then you need to decide what blogs to show in what order. That doesn't seem too bad. But it sure would be nice to immediately show post titles. (Remember: Delightful menu of cool stuff.) But this seems to require some kind of finer-grained post-level curation. How to do that?
 
-Well, you start by reminding yourself that people want to (a) see stuff they like, and (b) not have any magic algorithm moving around or hiding things, and (c) spend zero effort creating filters or rules. Since that's impossible, something has to give. But what?
-
-Well, you can ask the user to create rules. But if so, it must be *really* easy. I doubt that more than 10% of users will spend more than a few seconds on this, and only that if it's ridiculously easy and obvious and delightful. Instead of thinking about the easiest way to manage a powerful set of rules, I suggest thinking about what rules are possible given the ultra-severe constraints that human nature places on simplicity / easiness / obviousness / delight.
+Well, you could ask the user to create rules. If so, it must be *really* easy. I doubt that more than 10% of users will spend more than a few seconds on this, and only that if it's ridiculously easy and obvious and delightful. Instead of thinking about the easiest way to manage a powerful set of rules, I suggest thinking about what rules are possible given the ultra-severe constraints that human nature places on simplicity / easiness / obviousness / delight.
 
 And yet, those simple rules must be sufficient to spark joy when they look at the list of post titles. A few boring titles are fine, but users need to see *mostly* good stuff despite expending almost zero effort. That's just how it is.
 
-I think there's a promising pattern for this lurking in podcast apps. In some of them, subscribing to a podcast merely adds the episodes to your triage inbox. Then, if you want, you can mark the episodes of that podcast to get auto-queued. This effectively means there are two *subscription levels*. This is a good idea. It lowers the stakes when subscribing and it makes it emotionally easier to deal with someone who's producing too much noise. (Instead of cutting them out of your life completely, you can just kick it back to your triage inbox.)
+I think there's a promising pattern for this lurking in podcast apps. In some of them, subscribing to a podcast merely adds the episodes to your triage inbox. Then, if you want, you can mark the episodes to get auto-queued. This effectively means there are two *subscription levels*. This is a good idea! It lowers the stakes when subscribing and it makes it emotionally easier to deal with someone who's producing too much noise. (Instead of cutting them out of your life completely, you can just kick it back to your triage inbox.)
 
 While I'm not a fan of triage inboxes, there are many kinds of subscription levels worth exploring, for example:
 
@@ -228,7 +226,7 @@ While I'm not a fan of triage inboxes, there are many kinds of subscription leve
 * occasionally show me all new posts all batched together
 * only show me things you really think I'll like
 * occasionally add posts to some dusty secondary tab
-* bookmark, but never add posts anywhere.
+* bookmark but never add posts anywhere.
 
 Probably there should be 3-4 options at most. The right options depend on the rest of the app. The options need to be simple and delightful and obvious  Still, I suspect this idea could take you quite far. And what I really like is that all the levels for all subscriptions can be seen and adjusted from a single screen:
 
@@ -238,13 +236,13 @@ If you do this, then it's probably a good idea to default to having an algorithm
 
 ## Finer-grained curation
 
-But say you want finer-grained rules like, *please god no more Open Threads from Alice*. Forget where these rules come from for a moment. How can you make it a good experience just to *coexist* with these kinds of rules? The challenge is that people don't want to think about them most of the time, but they also don't want to "trust" them.
+But say you want finer-grained rules like, *please god no more Open Threads from Alice*. Forget where these rules come from for a moment. How can you make it a good experience just to *coexist* with them? The challenge is that people don't want to think about rules most of the time, but they also don't want to "trust" them.
 
 I actually think this has a pretty clear solution: If someone goes to the screen for a specific blog, they should always see all posts, including the filtered ones and *why* they're filtered.
 
 ![](/img/feed-readers/trust.svg)
 
-Suppose that view exists. Doesn't the model for users to create rules now almost suggest itself? Users should go to that screen and hit (filters) → (number of words) → (at least) → (1000), and the screen should instantly reflect the new filter regime. If they see something being filtered that they don't want filtered, they should hit (e.g. "economics ∈ tags") to delete or modify it.
+Suppose that view exists. Doesn't the model for users to create rules now almost suggest itself? Users should go to that screen and hit (filters) → (number of words) → (at least) → (1000), and the screen should instantly reflect the new filter regime. If they see something being filtered that they don't want filtered, they should hit the filter (e.g. "economics ∈ tags") to delete or modify it.
 
 But don't people hate creating rules? Yeah, probably. No one will use a feed reader that requires that. But that's OK! It just means that you must provide a reasonable default experience for people who want a casual relationship with their feed reader. Once (if?) they're invested and subscribed to 700 blogs, they should have the option to add rules and make that experience even better. It's not that rules aren't valuable, it's just that if they're *required*, then no one will grow into the position to experience them. If people had to learn to use pivot tables before they could use spreadsheets, then no one would use spreadsheets. And yet, lots of people use pivot tables.
 
@@ -256,7 +254,7 @@ OK, yes! Maybe rules as discussed in the previous section shouldn't be part of t
 
 I see three major concerns about algorithms: They could be inaccurate, they could be evil, or they could require the user to spend too much time rating stuff. For feed readers, I conjecture that none of these are huge problems.
 
-To start, why do people think algorithms are inaccurate or evil? Well, if you go to Netflix today, there are match % numbers, but they are worthless. If you go to tiktok, it is very engaging but also soul-shriveling. But in the long-long ago, you could rate movies with stars on Netflix and get predicted star ratings which were very good. We [know](https://dynomight.net/ranking/#what-happened-to-netflix) why Netflix killed star ratings. It wasn't because they were inaccurate. They killed them because some people don't like rating stuff, because the things you watch are different from the things you rate highly, and because Netflix wants money.
+To start, why do people think algorithms are inaccurate or evil? Well, if you go to Netflix today, there are match % numbers, but they are worthless. If you go to tiktok, it is very engaging but also soul-shriveling. But in the long-long ago, you could rate movies with stars on Netflix and get predicted star ratings, and they were very good. We [know](https://dynomight.net/ranking/#what-happened-to-netflix) why Netflix killed star ratings. It wasn't because they were inaccurate. They killed them because some people don't like rating stuff, because the things you watch are different from the things you rate highly, and because Netflix wants money.
 
 That is to say, if you had users rate individual blog posts, I expect that algorithms would be *very* good at predicting what ratings they'd give to future posts. I think people underrate this, simply because we don't interact with many algorithms that work that way.
 
@@ -268,7 +266,7 @@ Still, isn't it a bad experience to ask users to rate posts? Maybe. It's a compr
 
 But maybe people don't want that. Or maybe there's too much distance between explicit ratings and behavior—if you use explicit ratings only, users will give high ratings only to blog posts about Danish poetry, then they'll look at their feed full of Danish poetry, yawn, and go back to social media, where they can get political rage and thirst traps.
 
-Fine. Just use implicit signals like reading behavior. The amount of evil this can produce is quite small, because no matter how much you pander to the user's grubby implicit preferences, you're still working inside a set of user-chosen subscriptions. That still leaves you very, *very* far from social-media style engagement-maxxing. 
+Fine. Just use implicit signals like reading behavior. The amount of evil this can produce is small, because no matter how much you pander to the user's grubby implicit preferences, you're still working inside a set of user-chosen subscriptions. That still leaves you very, *very* far from social-media style engagement-maxxing. 
 
 Still worried about algorithms being evil? Then I suggest, following the 4th law, to give the user an explicit engagement slider. Let them choose how to balance their explicit ratings with the implicit preferences revealed by their behavior. Start it somewhere in the middle. Hell, start it out weighted towards engagement. No matter where they put the slider, it will still be better than the alternatives.
 
@@ -288,7 +286,7 @@ Actually, it's not the small things. It's the big things. But there are also a h
 
 6. Tables should work. Even if the table is huge, it should work. (This is harder than it might seem.) And equations, blockquotes, lists, blockquotes inside of lists, expandy boxes, and multiple image formats: They all need to work.
 
-Since I'm being so demanding, let me also suggest something that *doesn't* need to work at first, namely multi-device sync. This is definitely a nice feature, but it's technically difficult, because it means you can't just build a self-contained "app". Instead you have to have to have some way of saving and restoring state, and then build some kind of internet service thing that can resolve conflicts between different devices. This calcifies design choices when you need to stay flexible. Once you get over the idea of unread counts, it's not worth it. Worry about it later.
+Since I'm being so demanding, let me also suggest something that *doesn't* need to work at first, namely multi-device sync. This is definitely a nice feature, but it's technically difficult, because it moves you from building a self-contained "app" into building some kind of internet service thing that can save and restore state and resolve conflicts between devices. This calcifies design choices when you need to stay flexible. Once you get over the idea of unread counts, it's not worth it. Worry about it later.
 
 ## Get to it
 
