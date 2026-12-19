@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Feed readers have colossal screaming design issues"
+title: "Why people don't use RSS readers"
 image: /img/feed-readers/morgen-på-promenade.jpg
 tags: [computer, writing, lesswrong]
 description: "for example being bad"
