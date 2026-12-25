@@ -2,6 +2,16 @@
 <html lang="en">
 {% include head.html %}
 
+<style>
+  .red-green {
+    background: repeating-conic-gradient(#c41e3a 0% 25%, #1e7e34 25% 50%) 0 0 / 30px 30px;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-weight: bold;
+  }
+</style>
+
 <body>  
 <main>
 {{ content }}
